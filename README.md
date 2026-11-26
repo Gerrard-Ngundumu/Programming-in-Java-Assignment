@@ -51,3 +51,15 @@ Gerald Ngundumu
 
 ## 7. Academic Purpose
 This project was developed as part of the Programming in Java assignment.
+## 8. Transaction Process
+
+The banking system follows these steps:
+
+1. The user enters the account holder's name.
+2. The user enters the initial account balance.
+3. The user specifies the deposit amount.
+4. The user specifies the withdrawal amount.
+5. The deposit thread performs the deposit.
+6. The withdrawal thread performs the withdrawal.
+7. Synchronization ensures safe access to the account balance.
+8. The system displays the final account balance.
